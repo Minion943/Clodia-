@@ -1,0 +1,2 @@
+# Clodia-
+&lt;!DOCTYPE html> &lt;html> &lt;head>     &lt;title>My First Website&lt;/title> &lt;/head> &lt;body>      &lt;h1>Welcome to My Website&lt;/h1>     &lt;p>This is my first HTML page.&lt;/p>      &lt;h2>About Me&lt;/h2>     &lt;p>My name is Dominion. I am learning how to code.&lt;/p>      &lt;h3>My Skills&lt;/h3>     &lt;ul>         &lt;li>Graphic Design&lt;/li>         &lt;li>Flyer Design&lt;/li>       
